@@ -19,7 +19,7 @@ Covers synthetic data generation · ETL · KPI computation · demand forecasting
 
 ## Business Context
 
-This project simulates the full analytics stack for a **vertically-integrated, multinational single-use products company** — modeled after a real Houston-based manufacturer that sources from overseas factories and distributes across three channels.
+This project simulates the full analytics stack for a **vertically-integrated, multinational single-use products company** - modeled after a real Houston-based manufacturer that sources from overseas factories and distributes across three channels.
 
 | Layer | Details |
 |---|---|
@@ -31,7 +31,7 @@ This project simulates the full analytics stack for a **vertically-integrated, m
 **The business questions this pipeline answers:**
 
 - *Are we running out of stock on key SKUs before the next shipment arrives?*
-- *Which channel drives the most revenue and margin — Amazon, hospitals, or our own website?*
+- *Which channel drives the most revenue and margin, Amazon, hospitals, or our own website?*
 - *Is our Vietnam factory shipping on time, or are lead times creeping up?*
 - *How much of each category should we order from our factories next quarter?*
 - *Are institutional customers being charged their contracted prices?*
